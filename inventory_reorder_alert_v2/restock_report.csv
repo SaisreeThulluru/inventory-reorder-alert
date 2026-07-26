@@ -1,0 +1,5 @@
+Item Name,Current Quantity,Threshold,Priority,Suggested Reorder
+Laptop,8,10,Low,12
+Mouse,2,20,Critical,38
+Monitor,5,12,Low,19
+USB Cable,0,15,Critical,30

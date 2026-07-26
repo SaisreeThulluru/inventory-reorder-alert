@@ -1,0 +1,5 @@
+name,quantity,threshold,level,reorder_quantity
+Widget A,10,40,Low,70
+Widget B,5,20,Low,35
+Gadget X,2,10,Critical,18
+Gadget Y,0,15,Critical,30

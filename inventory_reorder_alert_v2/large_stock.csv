@@ -1,0 +1,21 @@
+Item Name,Current Quantity,Reorder Threshold
+Laptop,8,10
+Mouse,2,20
+Keyboard,15,10
+Monitor,5,12
+USB Cable,0,15
+Tablet,3,8
+Headphones,7,15
+Webcam,1,5
+Printer,4,10
+Scanner,2,7
+Router,6,12
+Switch,3,9
+Hard Drive,5,8
+SSD,2,6
+RAM,10,12
+Graphics Card,1,5
+Power Supply,3,7
+Cooling Fan,0,4
+Desk,1,2
+Chair,0,3
